@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nsikak J. Umoren | Cybersecurity Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: black;
+            color: #00ffcc;
+            overflow-x: hidden;
+        }
+
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+			width:100vw;
+			height: 100vh;
+            z-index: -1;
+        }
+
+        .header {
+            text-align: center;
+            padding: 80px 20px 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+            text-shadow: 0 0 10px #00ffcc;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            border: 1px solid #00ffcc;
+            color: #00ffcc;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00ffcc;
+            color: black;
+            box-shadow: 0 0 15px #00ffcc;
+        }
+
+        .section {
+            padding: 40px;
+            width: 80%;
+            margin: auto;
+        }
+
+        h2 {
+            border-bottom: 1px solid #00ffcc;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            margin-top: 15px;
+            padding: 15px;
+            border: 1px solid #00ffcc;
+            border-radius: 10px;
+            background: rgba(0,255,204,0.05);
+            line-height: 1.6;
+        }
+
+        /* HIGHLIGHTS */
+        .highlight-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .highlight-card {
+            width: 280px;
+            padding: 20px;
+            border: 1px solid #00ffcc;
+            border-radius: 15px;
+            text-align: center;
+            background: rgba(0,255,204,0.05);
+            transition: all 0.6s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .highlight-card .icon {
+            font-size: 35px;
+        }
+
+        .highlight-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #00ffcc;
+        }
+
+        .highlight-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tiger {
+            text-align: center;
+            font-size: 30px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="header">
+    <h1>Nsikak J. UMOREN</h1>
+
+    <a class="btn" href="https://joshuacustomdesignstht.my.canva.site/nsikak-umoren">Download Resume</a>
+    <a class="btn" href="https://github.com/njbu2904">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/nsikak-umoren-3500432a8/">LinkedIn</a>
+</div>
+
+<!-- HIGHLIGHTS -->
+<div class="section">
+    <h2>HIGHLIGHTS</h2>
+
+    <!-- FIXED: class typo + wrapper -->
+    <div class="card">
+        My journey in technology combines hands-on technical support experience, software development, and entrepreneurship. I focus on accessibility, especially for deaf users, by designing inclusive digital systems.
+    </div>
+
+    <div class="highlight-container">
+
+        <div class="highlight-card">
+            <div class="icon">🍎</div>
+            <b>Apple Experience</b>
+            <p>Technical support and customer engineering experience.</p>
+        </div>
+
+        <div class="highlight-card">
+            <div class="icon">🐯</div>
+            <b>Founder - THT & Partners LLC</b>
+            <p>Managed Airbnb short-term rental operations and guest experience.</p>
+        </div>
+
+        <div class="highlight-card">
+            <div class="icon">⚡</div>
+            <b>Web Development</b>
+            <p>Built interactive web applications using JavaScript.</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+    <h2>ABOUT</h2>
+
+    <div class="card">
+        Cybersecurity student specializing in Information Security and Assurance.
+    </div>
+
+    <div class="card">
+        My journey into cybersecurity started with curiosity about how technology works behind the scenes and how systems can be protected from threats. When I began studying Computer Technology at American Public University, I didn’t fully understand how deep the field of Information Security and Assurance really was. At first, it was just about learning basic IT concepts, how computers communicate, how networks function, and how systems are structured.
+
+As I continued through my courses, I started to see cybersecurity differently. It wasn’t just about computers, it was about protecting information, people, and organizations. I learned how attacks happen, how vulnerabilities are discovered, and how security professionals work to prevent and respond to real-world threats. Each class helped me think more critically and understand the responsibility that comes with managing digital systems.
+
+Over time, I became more confident in analyzing security problems and thinking like someone in the field. The assignments and projects pushed me to apply what I learned to real-life situations, not just theory. I began to develop a mindset where I question how systems are built and how they could be protected better.
+
+Now, as I move toward completing my degree, I am working on my capstone project, which focuses on active chat monitoring and suspicious activity detection. This project reflects everything I’ve learned so far and represents my transition from student to someone preparing for a professional role in cybersecurity.
+
+Overall, my experience at American Public University has shaped me into someone who not only understands technology but also understands the importance of securing it in a constantly evolving digital world.
+    </div>
+</div>
+
+<!-- BUSINESS -->
+<div class="section">
+    <h2>BUSINESS</h2>
+
+    <div class="card">
+        <b>THT and Partners LLC</b><br><br>
+        A short-term rental business focused on Airbnb operations, customer experience, and support for the deaf community involves managing rental properties while ensuring they are accessible, welcoming, and easy to use for all guests. This includes handling bookings, pricing, cleaning, and maintenance, along with providing clear communication methods such as text-based support, visual instructions, and accessible check-in processes. The goal is to create a comfortable and inclusive stay where deaf and hard-of-hearing guests can enjoy a smooth, stress-free experience and feel fully supported throughout their visit.
+        <div class="tiger" onclick="tigerClick()">🐯</div>
+    </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section">
+    <h2>PROJECTS</h2>
+
+    <div class="card">Active Chat Monitoring System (Python,SQLite)</div>
+    <div class="card">Portfolio Website (HTML, CSS, JavaScript)</div>
+	<div class="card">E-Commerce Website (React, Node.js)</div>
+	<div class="card">THT & Partners LLC (Short term, Real Estates)</div>
+</div>
+
+<script>
+// =====================
+// MATRIX BACKGROUND
+// =====================
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let letters = "01";
+letters = letters.split("");
+
+const fontSize = 14;
+const columns = canvas.width / fontSize;
+
+const drops = [];
+
+for (let x = 0; x < columns; x++)
+    drops[x] = 1;
+
+function draw() {
+    ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#00ffcc";
+    ctx.font = fontSize + "px arial";
+
+    for (let i = 0; i < drops.length; i++) {
+        const text = letters[Math.floor(Math.random() * letters.length)];
+        ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+        if (drops[i] * fontSize > canvas.height && Math.random() > 0.975)
+            drops[i] = 0;
+
+        drops[i]++;
+    }
+}
+
+setInterval(draw, 35);
+
+// =====================
+// HIGHLIGHT ANIMATION
+// =====================
+const cards = document.querySelectorAll(".highlight-card");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, { threshold: 0.2 });
+
+cards.forEach((card, index) => {
+    card.style.transitionDelay = `${index * 0.2}s`;
+    observer.observe(card);
+});
+
+// =====================
+// TIGER CLICK
+// =====================
+function tigerClick() {
+    alert("THT and Partners LLC - Business Active 🐯");
+}
+</script>
+
+</body>
+</html>
